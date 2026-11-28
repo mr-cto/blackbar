@@ -112,6 +112,7 @@ main { width: 100%; max-width: 1240px; margin: 0 auto; padding: 28px var(--pad) 
 .own-label { margin-top: 4px; }
 .intake-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 18px; }
 .fine { font-size: 12px; color: var(--ink-3); margin-top: 14px; }
+.fine a { color: inherit; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 
 /* Redact */
 .redact-head, .read-head, .letter-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 16px; }

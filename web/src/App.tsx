@@ -280,7 +280,7 @@ function Workbench() {
               )}
               {download != null && <Spinner label={`Downloading the on-device model ${Math.round(download * 100)}%`} />}
             </div>
-            <p className="fine">Nothing you paste is uploaded at this step. Information only, not medical, legal or financial advice.</p>
+            <p className="fine">Nothing you paste is uploaded at this step. Information only, not medical, legal or financial advice. <a href="https://vc.mrcto.ai/portfolio/blackbar">A Mr CTO venture</a></p>
           </div>
         </main>
       )}
